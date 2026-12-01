@@ -1,0 +1,26 @@
+
+/* Team Alpha - Initial Website Styling */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f6f9;
+    color: #333333;
+}
+
+header {
+    background-color: #243b55;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+h1 {
+    margin: 0;
+}
+
+main {
+    text-align: center;
+    padding: 30px;
+}
