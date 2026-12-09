@@ -7,7 +7,7 @@ SPM Assignment 3, BSSE 7th Semester, Riphah International University, Sahiwal Ca
 | Name | Roll / CMS ID | GitHub username | Member | Branches |
 |------|---------------|-----------------|--------|----------|
 | Muhammad Hussnain Fareed | FA'23-BSSE-0029 | hussnain144 | 1 (Lead) | feature/navbar, feature/styling, feature/title-1, docs/readme |
-| Muhammad Naeem Khan | To be confirmed | memerbui | 2 | feature/about-section, feature/team-section, feature/title-2 |
+| Muhammad Naeem Khan | F23-BSSE-0023 | memerbui | 2 | feature/about-section, feature/team-section, feature/title-2 |
 
 ## About the project
 
